@@ -1,0 +1,20 @@
+profiler:
+  session_name: "hetero_ai_benchmark_default"
+  schema_version: "1.0.0"
+  sampling_interval_ms: 10
+  output_dir: "./outputs/traces"
+  export_format: "json"
+
+targets:
+  - device_type: "GPU"
+    enabled: true
+  - device_type: "NPU"
+    enabled: true
+  - device_type: "LPU"
+    enabled: true
+
+metrics:
+  latency: true
+  ttft_tpot: true
+  power_telemetry: true
+  memory_footprint: true
