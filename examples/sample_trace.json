@@ -1,0 +1,102 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "trace_id": "trace-sample-0001",
+    "device": {
+      "vendor": "HyperAccel",
+      "model": "LPU-Gen1",
+      "device_type": "LPU",
+      "device_id": 0
+    },
+    "workload": {
+      "model_name": "Qwen3-4B",
+      "precision": "INT8",
+      "batch_size": 1,
+      "input_tokens": 512,
+      "output_tokens": 128
+    },
+    "metrics": {
+      "timestamp_ns": 1733900000000000000,
+      "duration_us": 14250.5,
+      "ttft_ms": 18.4,
+      "tpot_ms": 6.2,
+      "power_watts": 42.8,
+      "memory_used_mb": 4820.0
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "trace_id": "trace-sample-0002",
+    "device": {
+      "vendor": "HyperAccel",
+      "model": "LPU-Gen1",
+      "device_type": "LPU",
+      "device_id": 0
+    },
+    "workload": {
+      "model_name": "Qwen3-4B",
+      "precision": "INT8",
+      "batch_size": 1,
+      "input_tokens": 512,
+      "output_tokens": 128
+    },
+    "metrics": {
+      "timestamp_ns": 1733900000020000000,
+      "duration_us": 14000.0,
+      "ttft_ms": 18.1,
+      "tpot_ms": 6.1,
+      "power_watts": 42.0,
+      "memory_used_mb": 4820.0
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "trace_id": "trace-sample-0003",
+    "device": {
+      "vendor": "FuriosaAI",
+      "model": "RNGD",
+      "device_type": "NPU",
+      "device_id": 1
+    },
+    "workload": {
+      "model_name": "Qwen3-4B",
+      "precision": "INT8",
+      "batch_size": 1,
+      "input_tokens": 512,
+      "output_tokens": 128
+    },
+    "metrics": {
+      "timestamp_ns": 1733900000015000000,
+      "duration_us": 15810.2,
+      "ttft_ms": 21.0,
+      "tpot_ms": 7.4,
+      "power_watts": 38.5,
+      "memory_used_mb": 5120.0
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "trace_id": "trace-sample-0004",
+    "device": {
+      "vendor": "NVIDIA",
+      "model": "A100-80GB",
+      "device_type": "GPU",
+      "device_id": 2
+    },
+    "workload": {
+      "model_name": "Qwen3-4B",
+      "precision": "FP16",
+      "batch_size": 1,
+      "input_tokens": 512,
+      "output_tokens": 128
+    },
+    "metrics": {
+      "timestamp_ns": 1733900000030000000,
+      "duration_us": 11200.0,
+      "ttft_ms": 14.2,
+      "tpot_ms": 4.9,
+      "power_watts": 215.0,
+      "memory_used_mb": 8640.0
+    }
+  }
+]
