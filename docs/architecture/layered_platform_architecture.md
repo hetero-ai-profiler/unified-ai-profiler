@@ -35,12 +35,23 @@ graph TD
         DASH["Grafana 통합 대시보드 (49개 텔레메트리)"]
     end
 
-    F_SMI & F_TRACE --> F_ADP
-    M_ML & M_INJ --> M_ADP
+    F_SMI --> F_ADP
+    F_TRACE --> F_ADP
+    M_ML --> M_ADP
+    M_INJ --> M_ADP
     G_CUPTI --> G_ADP
-    F_ADP & M_ADP & G_ADP --> SCHEMA --> SYNC --> QUEUE
-    QUEUE -->|정상 연결| TCP --> COLL
-    QUEUE -->|단절·지연 시| SPOOL -.->|재연결 후 누락분 복구| COLL
+
+    F_ADP --> SCHEMA
+    M_ADP --> SCHEMA
+    G_ADP --> SCHEMA
+
+    SCHEMA --> SYNC
+    SYNC --> QUEUE
+
+    QUEUE -->|정상 연결| TCP
+    TCP --> COLL
+    QUEUE -->|단절·지연 시| SPOOL
+    SPOOL -.->|재연결 후 누락분 복구| COLL
     COLL --> DASH
 ```
 
