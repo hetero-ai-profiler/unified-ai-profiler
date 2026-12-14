@@ -1,0 +1,11 @@
+{"metric": "request.phase", "value": 0, "unit": "1", "ts": 641246456040042, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.arrival", "value": 641246453895785, "unit": "ns", "ts": 641246456040042, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.first_token", "value": 641246537453494, "unit": "ns", "ts": 641246456040042, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.last_token", "value": 641248578909162, "unit": "ns", "ts": 641246456040042, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.queue.duration", "value": 259204, "unit": "ns", "ts": 641246456040042, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.token.count", "value": 45, "unit": "{token}", "ts": 641246456040042, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.phase", "value": 1, "unit": "1", "ts": 641246537453494, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.arrival", "value": 641246453895785, "unit": "ns", "ts": 641246537453494, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.first_token", "value": 641246537453494, "unit": "ns", "ts": 641246537453494, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.last_token", "value": 641248578909162, "unit": "ns", "ts": 641246537453494, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
+{"metric": "request.token.count", "value": 37, "unit": "{token}", "ts": 641246537453494, "process.id": 572573, "request.id": "chatcmpl-6d2e3b71eaaa41ccbf5ff5e46c76cb92"}
