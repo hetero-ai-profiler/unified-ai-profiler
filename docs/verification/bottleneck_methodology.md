@@ -11,16 +11,16 @@
 서빙 프레임워크에서 수집된 `request.*` 레코드(`phase=0`: Prefill, `phase=1`: Decode)의 나노초($\text{ns}$) 타임스탬프를 이용하여 전체 응답 시간을 다음과 같이 분해한다.
 
 * **큐 대기 시간 ($T_{\text{queue}}$):**
-  $$T_{\text{queue}} = \texttt{request.queue.duration}$$
+  $$T_{\text{queue}} = \text{request.queue.duration}$$
 * **첫 토큰 생성 지연시간 ($T_{\text{TTFT}}$):**
-  $$T_{\text{TTFT}} = \texttt{request.first\_token} - \texttt{request.arrival} = T_{\text{queue}} + T_{\text{prefill\_exec}} + T_{\text{host\_overhead}}$$
+  $$T_{\text{TTFT}} = \text{request.first\_token} - \text{request.arrival} = T_{\text{queue}} + T_{\text{prefill\_exec}} + T_{\text{host\_overhead}}$$
 * **토큰당 평균 생성 시간 ($T_{\text{TPOT}}$):**
-  $$T_{\text{TPOT}} = \frac{\texttt{request.last\_token} - \texttt{request.first\_token}}{\texttt{request.token.count}_{\text{decode}} - 1}$$
+  $$T_{\text{TPOT}} = \frac{\text{request.last\_token} - \text{request.first\_token}}{\text{request.token.count}_{\text{decode}} - 1}$$
 
 ### 2.2 연산·전송·대기 구간 분리
-동일 요청(`process.id`, `request.id`)의 시간 창 $[\texttt{request.arrival}, \texttt{request.last\_token}]$ 내에 발생한 하위 하드웨어 이벤트를 매핑하여 순수 디바이스 점유 구간을 분리한다.
-* **순수 연산 구간 ($T_{\text{compute}}$):** $\sum (\texttt{kernel.end} - \texttt{kernel.start})$ (병합된 커널 실행 구간 합계)
-* **메모리 전송 구간 ($T_{\text{copy}}$):** $\sum (\texttt{copy.end} - \texttt{copy.start})$ (H2D/D2H/P2P 데이터 이동 시간)
+동일 요청(`process.id`, `request.id`)의 시간 창 $[\text{request.arrival}, \text{request.last\_token}]$ 내에 발생한 하위 하드웨어 이벤트를 매핑하여 순수 디바이스 점유 구간을 분리한다.
+* **순수 연산 구간 ($T_{\text{compute}}$):** $\sum (\text{kernel.end} - \text{kernel.start})$ (병합된 커널 실행 구간 합계)
+* **메모리 전송 구간 ($T_{\text{copy}}$):** $\sum (\text{copy.end} - \text{copy.start})$ (H2D/D2H/P2P 데이터 이동 시간)
 * **비연산 대기·스케줄링 구간 ($T_{\text{stall}}$):** $T_{\text{E2E}} - (T_{\text{compute}} \cup T_{\text{copy}})$
 
 ---
